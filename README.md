@@ -1,6 +1,11 @@
 [![Website](https://img.shields.io/website?label=diegoluisi.github.io%2Fdiegoluisi&style=for-the-badge&url=https%3A%2F%2Fdiegoluisi.github.io%2Fdiegoluisi%2F)](https://diegoluisi.github.io/diegoluisi/)
 [![Twitter Follow](https://img.shields.io/twitter/follow/diegoluisi?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2Fdiegoluisi&screen_name=devxp_tech)
-
+<a href="https://certdirectory.io/profile/diego-luisi?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/diego-luisi.svg?theme=dark">
+    <img alt="Diego Luisi on CertDirectory" src="https://certdirectory.io/badge/diego-luisi.svg">
+  </picture>
+</a>
 
 ## Hello World.. 👋
 
@@ -68,6 +73,7 @@
 <img src="https://images.credly.com/size/340x340/images/c35303ff-2b71-4f77-8fb2-c985c39dbf7f/blob" alt="LFEL1014: Scaling Cloud Native Applications with KEDA" width="120" height="120"/> </a>  
 <img src="https://images.credly.com/size/340x340/images/7caa3e89-2da5-4afc-a694-ebc4c5045c8f/blob" alt="LFS142: Introduction to Backstage - Developer Portals Made Easy" width="120" height="120"/> </a>
 <img src="https://images.credly.com/size/340x340/images/a13653a5-3902-4eb9-96ca-790f6b535d4e/blob" alt="LFS148: Getting Started with OpenTelemetry" width="120" height="120"/> </a>
+<img src="https://images.credly.com/size/340x340/images/1e6611ca-8afe-4ecc-ad4d-305fba52ee7e/1_LFCS-600x600.png" alt="LFCS: Linux Foundation Certified System Administrator" width="120" height="120">
 <img src="https://images.credly.com/size/340x340/images/7219d055-4e97-439c-b244-8fbe885fa06b/image.png" alt="CGOA: Certified GitOps Associate" width="120" height="120">
 <img src="https://images.credly.com/size/340x340/images/12624f9e-6b4a-43f0-b7a2-afb2c6cf8059/image.png" alt="CAPA: Certified Argo Project Associate" width="120" height="120">
 <img src="https://images.credly.com/size/340x340/images/bf3fc97e-a12c-4567-86ea-01639b9b15fb/blob" alt="CNPA: Certified Cloud Native Platform Engineering Associate" width="120" height="120">
@@ -88,7 +94,10 @@
 
 ### Languages and Tools 🛠️
 
+<!-- <a href="https://certdirectory.io/profile/diegoluisi?tab=projects&utm_source=github&utm_medium=readme&utm_campaign=stack-card"><picture><source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/stack/diegoluisi.svg?style=row&theme=dark"><img alt="Diego Luisi's tech stack" src="https://certdirectory.io/badge/stack/diegoluisi.svg?style=row"></picture></a> -->
+
 [![My Skills](https://skillicons.dev/icons?i=ansible,atom,aws,azure,bash,bitbucket,bsd,cassandra,debian,docker,dynamodb,elasticsearch,gcp,git,github,githubactions,gitlab,go,grafana,jenkins,kafka,kali,kubernetes,linux,md,mysql,nginx,openshift,postgres,prometheus,py,rabbitmq,redhat,redis,terraform,ubuntu,vim,vscode)](https://skillicons.dev)
+
 
 ### Resume 📄
 

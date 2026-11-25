@@ -67,6 +67,7 @@ Lead Platform Engineer with 20+ years in IT, including 10 years focused on DevOp
 <img src="https://images.credly.com/size/340x340/images/c35303ff-2b71-4f77-8fb2-c985c39dbf7f/blob" alt="LFEL1014: Scaling Cloud Native Applications with KEDA" width="60" height="60"/>
 <img src="https://images.credly.com/size/340x340/images/7caa3e89-2da5-4afc-a694-ebc4c5045c8f/blob" alt="LFS142: Introduction to Backstage - Developer Portals Made Easy" width="60" height="60"/>
 <img src="https://images.credly.com/size/340x340/images/a13653a5-3902-4eb9-96ca-790f6b535d4e/blob" alt="LFS148: Getting Started with OpenTelemetry" width="60" height="60"/>
+<img src="https://images.credly.com/size/340x340/images/1e6611ca-8afe-4ecc-ad4d-305fba52ee7e/1_LFCS-600x600.png" alt="LFCS: Linux Foundation Certified System Administrator" width="60" height="60">
 <img src="https://images.credly.com/size/340x340/images/7219d055-4e97-439c-b244-8fbe885fa06b/image.png" alt="CGOA: Certified GitOps Associate" width="60" height="60">
 <img src="https://images.credly.com/size/340x340/images/bf3fc97e-a12c-4567-86ea-01639b9b15fb/blob" alt="CNPA: Certified Cloud Native Platform Engineering Associate" width="60" height="60">
 <img src="https://images.credly.com/size/340x340/images/d84e4fb0-dc7f-4d79-b1eb-a8a973da4965/image.png" alt="CBA: Certified Backstage Associate" width="60" height="60">
@@ -108,7 +109,7 @@ Lead Platform Engineer with 20+ years in IT, including 10 years focused on DevOp
 ### The Hashgraph Group (Remote)
 
 **Role:** Lead Platform Engineer<br>
-**Period:** Jun 2024 - Present<br>
+**Period:** Jun 2024 - Nov 2026<br>
 **Industry:** Web3 / Blockchain
 
 - Lead a team of seven engineers while remaining hands-on, setting technical direction, mentoring engineers, and leading interviews for engineering hires.
