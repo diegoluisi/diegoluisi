@@ -9,11 +9,11 @@
 
 ## Hello World.. 👋
 
-### Hi, I'm Diego Luisi — DevOps / SRE / Platform Engineer | Open Source & GitOps Advocate 🤖
+### Senior Platform Engineer | DevOps & SRE | CNCF Kubestronaut | Kubernetes | Cloud | GitOps | Observability | Studying AI
 
 - 🚀 With 20+ years in IT, I've evolved from a Linux SysAdmin to a modern DevOps, SRE, and Platform Engineer — passionate about automation, infrastructure as code, and building reliable, scalable platforms.
 - 🏗️ Strong believer in GitOps and platform engineering — I work extensively with ArgoCD (including Autopilot, Events, Rollouts, Workflows) and Backstage to empower developer self-service and streamline operations.
-- 🏅 Certified: ☸️ Kubernetes Kubestronaut (CKA, CKAD, CKS, KCNA, KCSA) | 🛠️ HashiCorp (Terraform, Vault) | 🏗️ GitOps (CAPA) | 🧠 DevEx (CBA) | 🔭 Observability (PCA, OTCA) | ☁️ AWS
+- 🏅 Certified: ☸️ Kubernetes Kubestronaut (CKA, CKAD, CKS, KCNA, KCSA) | 🛠️ HashiCorp (Terraform, Vault) | 🐧 Linux Foundation Certified System Administrator (LFCS) | Certified Cloud Native Platform Engineering Associate (CNPA) | 🏗️ GitOps (CAPA) | 🧠 DevEx (CBA) | 🔭 Observability (PCA, OTCA) | ☁️ AWS
 - ☁️ Focused on cloud-native ecosystems, especially around Kubernetes, observability, and cross-account infrastructure management using tools like Crossplane and OpenTelemetry Collector.
 - 🛠️ Passionate about Open Source and DevEx, with hands-on contributions to building scalable internal platforms.
 - 🌱 Lifelong learner — currently sharpening my programming skills in Python and pursuing CNCF Kubestronaut Gold.
@@ -101,7 +101,7 @@
 
 ### Resume 📄
 
-[🇧🇷](https://github.com/diegoluisi/diegoluisi/blob/master/curriculum/Diego_Luisi_BR.md)[🇺🇸](https://github.com/diegoluisi/diegoluisi/blob/master/curriculum/Diego_Luisi.md)
+[🇺🇸](https://github.com/diegoluisi/diegoluisi/blob/master/curriculum/Diego_Luisi.md)
 
 ### Latest Blog posts 📝
 <!-- BLOG-POST-LIST:START -->

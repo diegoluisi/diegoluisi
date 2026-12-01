@@ -28,22 +28,20 @@ Lead Platform Engineer with 20+ years in IT, including 10 years focused on DevOp
 
 - Kubestronaut: Certified Kubernetes Administrator (CKA), Certified Kubernetes Application Developer (CKAD), Certified Kubernetes Security Specialist (CKS), Kubernetes and Cloud Native Associate (KCNA), and Kubernetes and Cloud Native Security Associate (KCSA)
 - HashiCorp Certified: Terraform Associate (003) and Vault Associate (002)
+- Linux Foundation Certified System Administrator (LFCS)
+- Certified Cloud Native Platform Engineering Associate (CNPA)
 - CNCF ecosystem: Certified Backstage Associate (CBA), Cilium Certified Associate (CCA), Istio Certified Associate (ICA), Kyverno Certified Associate (KCA), Prometheus Certified Associate (PCA), OpenTelemetry Certified Associate (OTCA), Certified GitOps Associate (CGOA), and Certified Argo Project Associate (CAPA)
-
-## Selected Training and Badges
-
-- Codefresh: GitOps Enterprise
 
 ## Professional Experience
 
 ### The Hashgraph Group (Remote)
 
 **Role:** Lead Platform Engineer<br>
-**Period:** Jun 2024 - Present<br>
+**Period:** Jun 2024 - Nov 2026<br>
 **Industry:** Web3 / Blockchain
 
-- Lead a team of seven engineers while remaining hands-on, setting technical direction, mentoring engineers, and leading interviews for engineering hires.
-- Own the platform roadmap and engineering standards, aligning infrastructure investment with product priorities and operational needs.
+- Led a team of seven engineers while remaining hands-on, setting technical direction, mentoring engineers, and leading interviews for engineering hires.
+- Owned the platform roadmap and engineering standards, aligning infrastructure investment with product priorities and operational needs.
 - Designed and implemented a hybrid, multi-environment platform spanning AWS and on-premises infrastructure, including Amazon EKS, EC2, VPC, Route 53, IAM, KMS, RDS, S3, ECR, CloudWatch, centralized governance, and secure VPN connectivity.
 - Standardized EKS and self-managed Kubernetes lifecycle management with reusable Terraform, Crossplane, Helm, and Argo CD blueprints, improving consistency and reducing manual operations.
 - Built developer self-service and automated delivery workflows with Backstage, GitHub Actions, and Atlantis, with Vault and External Secrets supporting secrets management.
