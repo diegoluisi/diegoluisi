@@ -38,8 +38,8 @@
 <img src="https://images.credly.com/size/110x110/images/f5efafe6-ebdc-485c-9ffa-3a05533e634b/blob" alt="Amazon EKS" width="120" height="120"/> </a>
 <img src="https://images.credly.com/size/340x340/images/b870667f-00a3-48d7-b988-9c02b441b883/image.png" alt="Well-Architected Proficient" width="120" height="120"/> </a>
 <img src="https://images.credly.com/size/340x340/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" alt="AWS Cloud Quest: Cloud Practitioner - Training Badge" width="120" height="120"/> </a>
-<img src="https://images.credly.com/size/340x340/images/0dc62494-dc94-469a-83af-e35309f27356/blob" alt="HashiCorp Certified: Terraform Associate (003)" width="120" height="120">
-<img src="https://images.credly.com/size/340x340/images/d5bf51f3-18cd-4a7a-8031-e2e365ebb0ba/blob" alt="HashiCorp Certified: Vault Associate (002)" width="120" height="120">
+<img src="https://images.credly.com/size/340x340/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" alt="HashiCorp Certified: Terraform Associate (003)" width="120" height="120">
+<img src="https://images.credly.com/size/340x340/images/b84d57ba-ca59-432e-a5e5-d4cafc63c25b/blob" alt="HashiCorp Certified: Vault Associate (002)" width="120" height="120">
 <img src="https://images.credly.com/size/340x340/images/f9f3c533-9b5a-47eb-8a3e-5734663116c0/image.png" alt="OPSWAT Introduction to Critical Infrastructure Protection (ICIP)
 " width="120" height="120"/>
 <img src="https://images.credly.com/size/340x340/images/32d83697-6930-4fc2-9d49-c24bec87e90f/image.png" alt="Fundamentals for Istio by Solo.io" width="120" height="120"/> </a>
