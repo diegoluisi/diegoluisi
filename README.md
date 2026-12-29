@@ -90,6 +90,7 @@
 <img src="https://images.credly.com/size/340x340/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" alt="KCNA: Kubernetes and Cloud Native Associate" width="120" height="120">
 <img src="https://images.credly.com/size/340x340/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" alt="KCSA: Kubernetes and Cloud Native Security Associate" width="120" height="120">
 <img src="https://images.credly.com/size/340x340/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" alt="Kubestronaut" width="120" height="120">
+<img src="https://images.credly.com/size/340x340/images/1dba0197-1013-4f23-8918-9479f77172d6/blob" alt="Golden Kubestronaut" width="120" height="120">
 </p>
 
 
